@@ -1,6 +1,6 @@
 // DYNAMIC TYPING EFFECT
 const typedTextSpan = document.querySelector("#typed-text");
-const textArray = ["Aspiring AI/ML Engineer","Machine Learning Practitioner","Data Scientist","Problem Solver"];
+const textArray = ["Full-Stack Software Engineer", "AI Integration Specialist", "Python & React Developer", "Serverless SaaS Architect"];
 const typingDelay=100,erasingDelay=50,newTextDelay=2000;
 let textArrayIndex=0,charIndex=0;
 
