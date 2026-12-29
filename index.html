@@ -3,124 +3,237 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lesego Makweya - Portfolio</title>
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta name="description" content="Portfolio of Lesego Makweya - Software Engineer specializing in AI Integration, Python Backend, and Serverless SaaS Architecture.">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Lesego Makweya | Software Engineer & AI Specialist">
+    <meta property="og:description" content="Building scalable serverless solutions with Cloudflare Workers, Supabase, and Gemini API.">
+    <meta property="og:image" content="img/profile.jpg">
+    <meta property="og:url" content="https://lmakweya9.github.io/">
+    <meta property="og:type" content="website">
+
+    <title>Lesego Makweya | Software Engineer & AI Specialist</title>
+    
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Rajdhani:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css?v=1.1">
+    
+    <!-- Local Styles (Clean Folder Structure) -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="dark-mode">
 
-    <header>
-        <div class="container">
-            <nav class="nav-bar">
-                <ul>
-                    <li><a href="#hero">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-                <button id="theme-toggle" aria-label="Toggle Dark Mode" class="theme-btn">
-                    <i class="fas fa-moon"></i>
-                </button>
-            </nav>
-        </div>
+    <!-- Sticky Header with ARIA Labels -->
+    <header role="banner">
+        <nav class="nav-bar container" aria-label="Main Navigation">
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#client-sites">Live Sites</a></li>
+                <li><a href="#credentials">Credentials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark/Light Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </nav>
     </header>
 
-    <section id="hero" class="container visible">
-        <img src="img/profile.jpg" alt="Lesego Makweya" width="150" height="150">
-        <h1>Lesego Makweya</h1>
-        <p><span id="typed-text">Software Engineer | Python & Fullstack Specialist</span><span class="blinking-cursor">|</span></p>
+    <!-- Hero Section -->
+    <section id="hero" class="container" aria-labelledby="hero-heading">
+        <img src="img/profile.jpg" alt="Lesego Makweya Professional Headshot" width="560" height="560">
+        <h1 id="hero-heading">Lesego Makweya</h1>
+        <p class="tagline">Software Engineer | <span id="typed-text"></span><span class="cursor" aria-hidden="true">|</span></p>
+        
         <div class="social-links">
-            <a href="https://linkedin.com/in/lesego-makweya-5777a11b3/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
-            <a href="https://github.com/lmakweya9" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/lesego-makweya-5777a11b3/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="https://github.com/lmakweya9" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+                <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="mailto:lesegomakweya.dev@gmail.com" aria-label="Send Email">
+                <i class="fas fa-envelope"></i> Email
+            </a>
+            <a href="CV/Lesego-Makweya-Software-Engineer-CV.pdf" download aria-label="Download Resume PDF">
+                <i class="fas fa-download"></i> Download CV
+            </a>
         </div>
     </section>
 
-    <section id="about" class="container visible">
-        <h2>About Me</h2>
+    <!-- About Section -->
+    <section id="about" class="container" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
         <div class="about-text">
-            <p>
-                I am a detail-oriented <strong>Software Engineer</strong> with a focus on scalable architecture and AI implementation. 
-                With a proven track record at <strong>XCORE Solutions</strong>, I specialize in delivering end-to-end web applications and decoupling complex mathematical logic from UI layers.
-            </p>
-            <p>
-                Currently, I am advancing my expertise in <strong>Artificial Intelligence</strong> at the AI Academy for Women to build automated, data-driven systems. I thrive in high-pressure environments, leveraging <strong>Python, React, and FastAPI</strong> to solve real-world problems.
-            </p>
+            <p>I am a detail-oriented Software Engineer based in Johannesburg, South Africa, with a focus on scalable architecture and AI implementation. With a proven track record at XCORE Solutions and as an Independent Consultant, I specialize in delivering end-to-end web applications and decoupling complex mathematical logic from UI layers.</p>
+            <p>Currently advancing my expertise in Artificial Intelligence through CAPACITI's AI Academy for Women, I build automated, data-driven systems that solve real-world business problems. I thrive in high-pressure environments, leveraging Python, React, and Cloudflare Workers to create secure, POPIA-compliant SaaS solutions.</p>
         </div>
     </section>
 
-    <section id="skills" class="container visible">
-        <h2>Technical Expertise</h2>
+    <!-- Skills Section -->
+    <section id="skills" class="container" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Technical Expertise</h2>
         <div class="skills-grid">
             <div class="skills-category">
-                <h3>Backend & Logic</h3>
+                <h3>Languages</h3>
                 <ul>
-                    <li><i class="fab fa-python"></i> Python (FastAPI / Flask)</li>
-                    <li><i class="fas fa-key"></i> JWT Authentication</li>
-                    <li><i class="fas fa-database"></i> PostgreSQL / SQLite</li>
-                    <li><i class="fas fa-code-branch"></i> CI/CD Pipelines</li>
+                    <li>Python (FastAPI / Flask)</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>TypeScript</li>
+                    <li>SQL (PostgreSQL / SQLite)</li>
+                    <li>HTML5 / CSS3</li>
                 </ul>
             </div>
             <div class="skills-category">
-                <h3>Frontend</h3>
+                <h3>AI & ML</h3>
                 <ul>
-                    <li><i class="fab fa-react"></i> React.js</li>
-                    <li><i class="fab fa-js"></i> JavaScript ES6+</li>
-                    <li><i class="fas fa-paint-brush"></i> Tailwind / CSS3</li>
-                    <li><i class="fas fa-mobile-alt"></i> Responsive Design</li>
+                    <li>Google Gemini API & LLM Integration</li>
+                    <li>PDF & BOQ Data Extraction Pipelines</li>
+                    <li>Prompt Engineering & Batch Queues</li>
+                    <li>Scikit-Learn & NLP</li>
+                    <li>Fairness Evaluation (Demographic Parity)</li>
+                </ul>
+            </div>
+            <div class="skills-category">
+                <h3>Backend & Cloud</h3>
+                <ul>
+                    <li>Cloudflare Workers & Queues</li>
+                    <li>Supabase & PostgreSQL</li>
+                    <li>FastAPI & Node.js</li>
+                    <li>REST APIs & Serverless Architecture</li>
+                    <li>Docker & JWT Authentication</li>
+                </ul>
+            </div>
+            <div class="skills-category">
+                <h3>Frontend & DevOps</h3>
+                <ul>
+                    <li>React & Next.js</li>
+                    <li>Tailwind CSS</li>
+                    <li>Vercel & Render Deployment</li>
+                    <li>GitHub Actions (CI/CD) & PyTest</li>
+                    <li>POPIA Compliance & Security</li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <section id="projects" class="container visible">
-        <h2>Featured Projects</h2>
+    <!-- Projects Section -->
+    <section id="projects" class="container" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Featured Projects</h2>
         <div class="project-grid">
-            <div class="project-card highlight">
-                <h3>Freelance Dashboard</h3>
-                <p>Full-stack financial hub featuring secure JWT authentication and real-time revenue tracking for freelancers.</p>
+            <!-- Flagship Project -->
+            <article class="project-card highlight">
+                <h3>AI Tender & BOQ Pricing Engine</h3>
+                <p>Serverless B2B SaaS platform built with Cloudflare Workers, Queues, Supabase, and Gemini API. Ingests 300+ page PDF tenders with 93% extraction accuracy, cutting manual pricing from 40 hours to &lt;15 minutes.</p>
                 <div class="project-links">
-                    <a href="projects/freelance-management-dashboard.html" class="button">View Project</a>
-                    <a href="https://github.com/lmakweya9/freelance-dashboard" target="_blank" class="button">GitHub</a>
+                    <a href="projects/ai-tender-engine.html" class="button">Architecture Case Study</a>
                 </div>
-            </div>
+            </article>
 
-            <div class="project-card">
-                <h3>Math Evaluator</h3>
-                <p>Scientific calculator engine built with OOP principles, decoupling complex math logic from the UI layer.</p>
+            <!-- Freelance Dashboard -->
+            <article class="project-card">
+                <h3>Freelance Management Dashboard</h3>
+                <p>Full-stack financial hub featuring secure JWT authentication and real-time revenue aggregation. Deployed via Vercel + Render with strict CORS configuration.</p>
                 <div class="project-links">
-                    <a href="projects/math-expression-evaluator.html" class="button">View Case Study</a>
-                    <a href="https://github.com/lmakweya9/math-expression-evaluator" target="_blank" class="button">GitHub</a>
+                    <a href="projects/freelance-management-dashboard.html" class="button">Case Study</a>
+                    <a href="https://github.com/lmakweya9" target="_blank" rel="noopener noreferrer" class="button"><i class="fab fa-github"></i> GitHub</a>
                 </div>
-            </div>
+            </article>
 
-            <div class="project-card">
+            <!-- Math Evaluator -->
+            <article class="project-card">
+                <h3>Math Expression Evaluator</h3>
+                <p>Scientific calculator engine built with strict OOP principles, decoupling complex math logic from the UI layer. Includes robust error handling and automated CI/CD pipeline.</p>
+                <div class="project-links">
+                    <a href="projects/math-expression-evaluator.html" class="button">Case Study</a>
+                    <a href="https://github.com/lmakweya9/math-expression-evaluator" target="_blank" rel="noopener noreferrer" class="button"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </article>
+
+            <!-- FairCV-Match -->
+            <article class="project-card">
                 <h3>FairCV-Match</h3>
-                <p>Interpretable NLP tool matching CVs to job descriptions using Scikit-Learn for recruitment optimization.</p>
+                <p>Interpretable NLP recruitment matcher using Python & Scikit-Learn. Evaluates demographic parity fairness when matching CVs to job descriptions.</p>
                 <div class="project-links">
-                    <a href="projects/faircv-match.html" class="button">View Case Study</a>
-                    <a href="https://github.com/lmakweya9/faircv-match" target="_blank" class="button">GitHub</a>
+                    <a href="projects/faircv-match.html" class="button">Case Study</a>
+                    <a href="https://github.com/lmakweya9/faircv-match" target="_blank" rel="noopener noreferrer" class="button"><i class="fab fa-github"></i> GitHub</a>
                 </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Client Live Sites Section -->
+    <section id="client-sites" class="container" aria-labelledby="clients-heading">
+        <h2 id="clients-heading">Production Deployments</h2>
+        <div class="project-grid">
+            <article class="project-card">
+                <h3>XCORE Solutions</h3>
+                <p>Semantic HTML, reusable React components, and advanced caching strategies resulting in a 40% SEO ranking lift and 1.5s faster page loads.</p>
+                <div class="project-links">
+                    <a href="https://xcore.solutions" target="_blank" rel="noopener noreferrer" class="button">Visit Site</a>
+                </div>
+            </article>
+            <article class="project-card">
+                <h3>MEL South Africa</h3>
+                <p>Responsive corporate site featuring custom UI components and seamless plugin integration for business operations.</p>
+                <div class="project-links">
+                    <a href="https://mel-sa.co.za" target="_blank" rel="noopener noreferrer" class="button">Visit Site</a>
+                </div>
+            </article>
+            <article class="project-card">
+                <h3>PD Career Coaching</h3>
+                <p>Career consultancy platform with responsive layout and optimized inquiry workflows for lead generation.</p>
+                <div class="project-links">
+                    <a href="https://pdcareercoaching.co.za" target="_blank" rel="noopener noreferrer" class="button">Visit Site</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Credentials Section -->
+    <section id="credentials" class="container" aria-labelledby="creds-heading">
+        <h2 id="creds-heading">Education & Certifications</h2>
+        <div class="skills-grid">
+            <div class="skills-category">
+                <h3>AI Academy for Women (CAPACITI)</h3>
+                <p>Specialization: AI & Machine Learning Implementation<br><small>Apr 2025 – Apr 2026</small></p>
+            </div>
+            <div class="skills-category">
+                <h3>WeThinkCode</h3>
+                <p>Software Development Studies, NQF Level 6 Diploma<br><small>Sep 2021 – Dec 2022</small></p>
+            </div>
+            <div class="skills-category">
+                <h3>Industry Certifications</h3>
+                <ul>
+                    <li>IBM AI Engineering Professional Certificate (Coursera, 2025)</li>
+                    <li>Responsive Web Design & JavaScript Algorithms (freeCodeCamp, 2021)</li>
+                </ul>
             </div>
         </div>
     </section>
 
-    <section id="contact" class="container visible">
-        <h2>Get in Touch</h2>
+    <!-- Contact Section -->
+    <section id="contact" class="container" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Get In Touch</h2>
         <div class="contact-content">
             <p>Always open to new opportunities, collaborations, or a chat about AI and Web Dev.</p>
-            <form action="https://formspree.io/f/mblkdeyy" method="POST" class="contact-form">
+            <form action="https://formsubmit.co/lesegomakweya.dev@gmail.com" method="POST" class="contact-form" novalidate>
+                <input type="hidden" name="_subject" value="New Portfolio Inquiry">
+                <input type="hidden" name="_captcha" value="false">
+                
                 <div class="form-group">
                     <label for="name">Name</label>
-                    <input type="text" id="name" name="name" required>
+                    <input type="text" id="name" name="name" required autocomplete="name">
                 </div>
                 <div class="form-group">
                     <label for="email">Email</label>
-                    <input type="email" id="email" name="_replyto" required>
+                    <input type="email" id="email" name="email" required autocomplete="email">
                 </div>
                 <div class="form-group">
                     <label for="message">Message</label>
@@ -131,12 +244,12 @@
         </div>
     </section>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Lesego Makweya. Built with FastAPI, React, and Clean Code.</p>
-        </div>
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2026 Lesego Makweya. Built with FastAPI, React, and Clean Code.</p>
     </footer>
 
-    <script src="js/script.js?v=1.0" defer></script>
+    <!-- Local Scripts (Clean Folder Structure) -->
+    <script src="js/script.js"></script>
 </body>
 </html>
