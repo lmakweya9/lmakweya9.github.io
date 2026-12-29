@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Case study of a scientific calculator engine built with strict OOP principles, decoupled logic, and automated CI/CD testing via GitHub Actions.">
-
+    
     <!-- Open Graph / Social Media -->
     <meta property="og:title" content="Math Expression Evaluator | OOP & CI/CD Case Study">
     <meta property="og:description" content="A professional-grade scientific computing engine demonstrating strict separation of concerns, robust error handling, and automated unit testing.">
@@ -12,79 +12,79 @@
     <meta property="og:type" content="article">
 
     <title>Math Expression Evaluator | OOP & CI/CD Case Study</title>
-
+    
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
-
+    
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
+    
     <!-- Parent Styles (Clean Folder Structure) -->
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="dark-mode">
 
-<!-- Sticky Header with ARIA Labels -->
-<header role="banner">
-    <nav class="nav-bar container" aria-label="Project Navigation">
-        <ul>
-            <li><a href="../index.html#hero">Home</a></li>
-            <li><a href="../index.html#projects">Back to Projects</a></li>
-        </ul>
-        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark/Light Mode">
-            <i class="fas fa-moon"></i>
-        </button>
-    </nav>
-</header>
+    <!-- Sticky Header with ARIA Labels -->
+    <header role="banner">
+        <nav class="nav-bar container" aria-label="Project Navigation">
+            <ul>
+                <li><a href="../index.html#hero">Home</a></li>
+                <li><a href="../index.html#projects">Back to Projects</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark/Light Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </nav>
+    </header>
 
-<!-- Project Detail Section -->
-<section id="project-detail" class="container" aria-labelledby="project-heading">
-    <p class="tagline">Decoupled Logic & Scientific Computing Engine</p>
-    <h2 id="project-heading">Math Expression Evaluator</h2>
+    <!-- Project Detail Section -->
+    <section id="project-detail" class="container" aria-labelledby="project-heading">
+        <p class="tagline">Decoupled Logic & Scientific Computing Engine</p>
+        <h2 id="project-heading">Math Expression Evaluator</h2>
+        
+        <div class="project-meta" role="list" aria-label="Technologies Used">
+            <span role="listitem"><i class="fab fa-python"></i> Python 3.x</span>
+            <span role="listitem"><i class="fas fa-code-branch"></i> OOP Architecture</span>
+            <span role="listitem"><i class="fas fa-vial"></i> Unit Testing (PyTest)</span>
+            <span role="listitem"><i class="fas fa-desktop"></i> Tkinter UI</span>
+            <span role="listitem"><i class="fab fa-github"></i> GitHub Actions CI/CD</span>
+        </div>
 
-    <div class="project-meta" role="list" aria-label="Technologies Used">
-        <span role="listitem"><i class="fab fa-python"></i> Python 3.x</span>
-        <span role="listitem"><i class="fas fa-code-branch"></i> OOP Architecture</span>
-        <span role="listitem"><i class="fas fa-vial"></i> Unit Testing (PyTest)</span>
-        <span role="listitem"><i class="fas fa-desktop"></i> Tkinter UI</span>
-        <span role="listitem"><i class="fab fa-github"></i> GitHub Actions CI/CD</span>
-    </div>
+        <article>
+            <h3>Project Overview</h3>
+            <p>This project serves as a deep-dive into core software engineering principles. I engineered a professional-grade scientific calculator by strictly decoupling the mathematical evaluation engine from the user interface layer. This architectural decision ensures that the complex parsing and calculation logic remains completely independent and can be reused in web or mobile applications without modification.</p>
+        </article>
 
-    <article>
-        <h3>Project Overview</h3>
-        <p>This project serves as a deep-dive into core software engineering principles. I engineered a professional-grade scientific calculator by strictly decoupling the mathematical evaluation engine from the user interface layer. This architectural decision ensures that the complex parsing and calculation logic remains completely independent and can be reused in web or mobile applications without modification.</p>
-    </article>
+        <article>
+            <h3>Key Technical Achievements</h3>
+            <ul>
+                <li><strong>Strict Separation of Concerns:</strong> Designed a modular architecture where the CalculatorEngine class handles all mathematical operations, while the UI layer solely manages user interaction and display updates.</li>
+                <li><strong>Robust Error Handling Framework:</strong> Implemented comprehensive exception handling to gracefully manage syntax errors, domain exceptions (e.g., division by zero), and invalid inputs without crashing the application.</li>
+                <li><strong>Automated Quality Assurance:</strong> Integrated a full PyTest suite covering edge cases and complex expressions, ensuring mathematical accuracy is maintained across all development cycles.</li>
+                <li><strong>CI/CD Pipeline Integration:</strong> Configured GitHub Actions to automatically run the test suite on every commit, providing immediate feedback on code integrity and preventing regressions.</li>
+            </ul>
+        </article>
 
-    <article>
-        <h3>Key Technical Achievements</h3>
-        <ul>
-            <li><strong>Strict Separation of Concerns:</strong> Designed a modular architecture where the CalculatorEngine class handles all mathematical operations, while the UI layer solely manages user interaction and display updates.</li>
-            <li><strong>Robust Error Handling Framework:</strong> Implemented comprehensive exception handling to gracefully manage syntax errors, domain exceptions (e.g., division by zero), and invalid inputs without crashing the application.</li>
-            <li><strong>Automated Quality Assurance:</strong> Integrated a full PyTest suite covering edge cases and complex expressions, ensuring mathematical accuracy is maintained across all development cycles.</li>
-            <li><strong>CI/CD Pipeline Integration:</strong> Configured GitHub Actions to automatically run the test suite on every commit, providing immediate feedback on code integrity and preventing regressions.</li>
-        </ul>
-    </article>
+        <article>
+            <h3>The Engineering Challenge</h3>
+            <p>The primary challenge was building a parser capable of handling operator precedence, parentheses, and variable state management while maintaining clean, testable code. This was solved by implementing a recursive descent parser within the Engine class, which processes mathematical expressions according to standard order of operations before passing results to the UI.</p>
+        </article>
 
-    <article>
-        <h3>The Engineering Challenge</h3>
-        <p>The primary challenge was building a parser capable of handling operator precedence, parentheses, and variable state management while maintaining clean, testable code. This was solved by implementing a recursive descent parser within the Engine class, which processes mathematical expressions according to standard order of operations before passing results to the UI.</p>
-    </article>
+        <div style="margin-top: 3rem; text-align: center;">
+            <a href="https://github.com/lmakweya9/math-expression-evaluator" target="_blank" rel="noopener noreferrer" class="button" style="margin-right: 1rem;">View Repository</a>
+            <br><br>
+            <a href="../index.html#projects" class="button">← Back to Portfolio</a>
+        </div>
+    </section>
 
-    <div style="margin-top: 3rem; text-align: center;">
-        <a href="https://github.com/lmakweya9/math-expression-evaluator" target="_blank" rel="noopener noreferrer" class="button" style="margin-right: 1rem;">View Repository</a>
-        <br><br>
-        <a href="../index.html#projects" class="button">← Back to Portfolio</a>
-    </div>
-</section>
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2026 Lesego Makweya. Built with FastAPI, React, and Clean Code.</p>
+    </footer>
 
-<!-- Footer -->
-<footer role="contentinfo">
-    <p>&copy; 2026 Lesego Makweya.</p>
-</footer>
-
-<!-- Parent Scripts (Clean Folder Structure) -->
-<script src="../js/script.js"></script>
+    <!-- Parent Scripts (Clean Folder Structure) -->
+    <script src="../js/script.js"></script>
 </body>
 </html>
