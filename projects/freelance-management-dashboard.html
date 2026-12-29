@@ -3,117 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Case study of a secure full-stack freelance management dashboard built with React, FastAPI, PostgreSQL, and JWT authentication.">
 
-    <title>Freelance Management Dashboard - Lesego Makweya</title>
-    <meta name="description" content="A full-stack financial hub for freelancers featuring secure JWT authentication and real-time budget tracking. Built with FastAPI and React.">
-    <meta name="keywords" content="Full Stack Developer, FastAPI, React, JWT Authentication, Software Engineer, Lesego Makweya, Freelance Dashboard">
-    <meta name="author" content="Lesego Makweya">
-
-    <meta property="og:title" content="Freelance Management Dashboard - Lesego Makweya">
-    <meta property="og:description" content="Secure financial hub for freelancers featuring JWT authentication and real-time revenue engines.">
-    <meta property="og:type" content="website">
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Freelance Management Dashboard | Full-Stack Case Study">
+    <meta property="og:description" content="Secure financial hub featuring stateless JWT auth, real-time revenue aggregation, and decoupled Vercel + Render deployment.">
     <meta property="og:url" content="https://lmakweya9.github.io/projects/freelance-management-dashboard.html">
-    <meta property="og:image" content="https://lmakweya9.github.io/img/dashboard-preview.webp">
+    <meta property="og:type" content="article">
 
+    <title>Freelance Management Dashboard | Full-Stack Case Study</title>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Rajdhani:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    <link rel="stylesheet" href="../css/style.css?v=1.1">
+    <!-- Parent Styles (Clean Folder Structure) -->
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="dark-mode">
 
-<header>
-    <div class="container">
-        <nav class="nav-bar">
-            <ul>
-                <li><a href="../index.html#hero">Home</a></li>
-                <li><a href="../index.html#about">About</a></li>
-                <li><a href="../index.html#skills">Skills</a></li>
-                <li><a href="../index.html#projects">Projects</a></li>
-                <li><a href="../index.html#contact">Contact</a></li>
-            </ul>
-            <button id="theme-toggle" aria-label="Toggle Dark Mode" class="theme-btn">
-                <i class="fas fa-moon"></i>
-            </button>
-        </nav>
-    </div>
+<!-- Sticky Header with ARIA Labels -->
+<header role="banner">
+    <nav class="nav-bar container" aria-label="Project Navigation">
+        <ul>
+            <li><a href="../index.html#hero">Home</a></li>
+            <li><a href="../index.html#projects">Back to Projects</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark/Light Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+    </nav>
 </header>
 
-<main class="container">
-    <section id="project-detail" class="visible">
-        <h1>Freelance Management Dashboard</h1>
-        <p class="tagline">Full-Stack Hub for Secure Client & Financial Management</p>
+<!-- Project Detail Section -->
+<section id="project-detail" class="container" aria-labelledby="project-heading">
+    <p class="tagline">Full-Stack Hub for Secure Client & Financial Management</p>
+    <h2 id="project-heading">Freelance Management Dashboard</h2>
 
-        <div class="project-meta">
-            <span><i class="fab fa-react"></i> React & Tailwind</span>
-            <span><i class="fab fa-python"></i> FastAPI & PostgreSQL</span>
-            <span><i class="fas fa-shield-alt"></i> JWT Authentication</span>
-            <span><i class="fas fa-cloud"></i> Vercel & Render</span>
-        </div>
-
-        <div class="about-text" style="text-align: left; margin: 2rem 0;">
-            <h2>Project Overview</h2>
-            <p>Developed to replace manual spreadsheet tracking, this application provides a centralized source of truth for freelance earnings, project timelines, and client statuses. The core focus was on <strong>security</strong> and <strong>decoupled architecture</strong>.</p>
-            
-            
-
-            <h2>Key Technical Achievements</h2>
-            <ul style="list-style: none; padding-left: 0;">
-                <li style="margin-bottom: 1rem;">
-                    <strong><i class="fas fa-lock" style="color: var(--color-accent);"></i> Stateless Security:</strong> 
-                    Engineered a robust authentication system using JSON Web Tokens (JWT). Implemented Bcrypt for secure password hashing and middleware for protected route verification.
-                </li>
-                <li style="margin-bottom: 1rem;">
-                    <strong><i class="fas fa-chart-line" style="color: var(--color-accent);"></i> Revenue Engine:</strong> 
-                    Built a real-time budget aggregator that dynamically calculates total earnings, pending payments, and active project costs across the entire database.
-                </li>
-                <li style="margin-bottom: 1rem;">
-                    <strong><i class="fas fa-server" style="color: var(--color-accent);"></i> Decoupled Architecture:</strong> 
-                    Orchestrated a modern deployment strategy by hosting the FastAPI backend on Render and the React frontend on Vercel, optimized with secure CORS policies.
-                </li>
-            </ul>
-
-            <h2>The Challenge</h2>
-            <p>The primary challenge was ensuring seamless data flow between the frontend and backend while maintaining strictly defined data types. This was solved by utilizing <strong>Pydantic</strong> models in FastAPI to validate API requests and responses, ensuring the UI always receives clean, reliable data.</p>
-        </div>
-
-        <div class="project-links">
-            <a href="https://freelance-dashboard-ruddy.vercel.app/" target="_blank" class="button">Live Demo</a>
-            <a href="https://github.com/lmakweya9/freelance-dashboard" target="_blank" class="button"><i class="fab fa-github"></i> View Repository</a>
-            <a href="../index.html#projects" class="button" style="background: var(--color-card); border: 1px solid var(--color-accent); color: var(--color-text);">Back to Portfolio</a>
-        </div>
-    </section>
-</main>
-
-<footer>
-    <div class="container">
-        <p>&copy; 2026 Lesego Makweya. Portfolio built with Clean Code principles.</p>
+    <div class="project-meta" role="list" aria-label="Technologies Used">
+        <span role="listitem"><i class="fab fa-react"></i> React & Tailwind CSS</span>
+        <span role="listitem"><i class="fas fa-server"></i> FastAPI & PostgreSQL</span>
+        <span role="listitem"><i class="fas fa-key"></i> JWT Authentication</span>
+        <span role="listitem"><i class="fas fa-cloud"></i> Vercel & Render Deployment</span>
     </div>
+
+    <article>
+        <h3>Project Overview</h3>
+        <p>Developed to replace manual spreadsheet tracking, this application provides a centralized source of truth for freelance earnings, project timelines, and client statuses. The core focus was on security, type safety, and decoupled architecture.</p>
+    </article>
+
+    <article>
+        <h3>Key Technical Achievements</h3>
+        <ul>
+            <li><strong>Stateless Security:</strong> Engineered a robust authentication system using JSON Web Tokens (JWT). Implemented Bcrypt for secure password hashing and middleware for protected route verification.</li>
+            <li><strong>Revenue Engine:</strong> Built a real-time budget aggregator that dynamically calculates total earnings, pending payments, and active project costs across the entire database.</li>
+            <li><strong>Decoupled Architecture:</strong> Orchestrated a modern deployment strategy by hosting the FastAPI backend on Render and the React frontend on Vercel, optimized with secure CORS policies.</li>
+            <li><strong>Type-Safe Data Flow:</strong> Utilized Pydantic models in FastAPI to validate all API requests and responses, ensuring the UI always receives clean, reliable data without runtime errors.</li>
+        </ul>
+    </article>
+
+    <article>
+        <h3>The Challenge</h3>
+        <p>The primary challenge was ensuring seamless data flow between the frontend and backend while maintaining strictly defined data types. This was solved by utilizing Pydantic models in FastAPI to validate API requests and responses, ensuring the UI always receives clean, reliable data.</p>
+    </article>
+
+    <div style="margin-top: 3rem; text-align: center;">
+        <a href="https://freelance-dashboard-ruddy.vercel.app/" target="_blank" rel="noopener noreferrer" class="button" style="margin-right: 1rem;">Live Demo</a>
+        <a href="https://github.com/lmakweya9/freelance-dashboard" target="_blank" rel="noopener noreferrer" class="button">View Repository</a>
+        <br><br>
+        <a href="../index.html#projects" class="button">← Back to Portfolio</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer role="contentinfo">
+    <p>&copy; 2026 Lesego Makweya. Built with FastAPI, React, and Clean Code.</p>
 </footer>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Freelance Management Dashboard",
-  "operatingSystem": "Web",
-  "applicationCategory": "BusinessApplication",
-  "author": {
-    "@type": "Person",
-    "name": "Lesego Makweya"
-  },
-  "description": "Secure financial hub for freelancers featuring JWT authentication and real-time revenue tracking.",
-  "softwareVersion": "1.0",
-  "offers": {
-    "@type": "Offer",
-    "price": "0.00",
-    "priceCurrency": "USD"
-  }
-}
-</script>
-
-<script src="../js/script.js?v=1.0" defer></script>
+<!-- Parent Scripts (Clean Folder Structure) -->
+<script src="../js/script.js"></script>
 </body>
 </html>
