@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Technical deep-dive into a serverless AI tender pricing engine built with Cloudflare Workers, Supabase, and Gemini API. 93% extraction accuracy.">
+    <meta name="description" content="Technical deep-dive into DocuParse, a serverless AI tender pricing engine built with Cloudflare Workers, Supabase, and Gemini API. 93% extraction accuracy.">
 
     <!-- Open Graph / Social Media -->
-    <meta property="og:title" content="AI Tender & BOQ Pricing Engine | Architecture Case Study">
-    <meta property="og:description" content="Serverless B2B SaaS platform that ingests 300+ page PDF tenders with 93% extraction accuracy using Cloudflare Workers and Gemini API.">
+    <meta property="og:title" content="DocuParse — AI Tender & BOQ Pricing Engine | Case Study">
+    <meta property="og:description" content="Serverless B2B architecture that ingests 300+ page PDF tenders with 93% extraction accuracy using Cloudflare Workers and Gemini API.">
     <meta property="og:url" content="https://lmakweya9.github.io/projects/ai-tender-engine.html">
     <meta property="og:type" content="article">
 
-    <title>AI Tender & BOQ Pricing Engine | Architecture Case Study</title>
+    <title>DocuParse — AI Tender &amp; BOQ Pricing Engine | Architecture Case Study</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,74 +21,93 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    <!-- Parent Styles (Clean Folder Structure) -->
+    <!-- Parent Styles -->
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="dark-mode">
 
-<!-- Sticky Header with ARIA Labels -->
-<header role="banner">
-    <nav class="nav-bar container" aria-label="Project Navigation">
-        <ul>
-            <li><a href="../index.html#hero">Home</a></li>
-            <li><a href="../index.html#projects">Back to Projects</a></li>
-        </ul>
-        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark/Light Mode">
-            <i class="fas fa-moon"></i>
-        </button>
-    </nav>
-</header>
+    <!-- Sticky Header with ARIA Labels -->
+    <header role="banner">
+        <nav class="nav-bar container" aria-label="Project Navigation">
+            <ul>
+                <li><a href="../index.html#hero">Home</a></li>
+                <li><a href="../index.html#projects">Back to Projects</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark/Light Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </nav>
+    </header>
 
-<!-- Project Detail Section -->
-<section id="project-detail" class="container" aria-labelledby="project-heading">
-    <p class="tagline">Serverless AI Document Processing Pipeline</p>
-    <h2 id="project-heading">AI Tender & BOQ Pricing Engine</h2>
+    <!-- Project Detail Section -->
+    <section id="project-detail" class="container" aria-labelledby="project-heading">
+        <p class="tagline">Serverless AI Document Processing Pipeline</p>
+        <h2 id="project-heading">DocuParse — AI Tender &amp; BOQ Pricing Engine</h2>
 
-    <div class="project-meta" role="list" aria-label="Technologies Used">
-        <span role="listitem"><i class="fas fa-code"></i> Cloudflare Workers & Queues</span>
-        <span role="listitem"><i class="fas fa-database"></i> Supabase (PostgreSQL)</span>
-        <span role="listitem"><i class="fas fa-brain"></i> Google Gemini API</span>
-        <span role="listitem"><i class="fab fa-react"></i> React + Tailwind CSS</span>
-        <span role="listitem"><i class="fas fa-shield-alt"></i> POPIA Compliant</span>
-    </div>
+        <div class="project-meta" role="list" aria-label="Technologies Used">
+            <span role="listitem"><i class="fas fa-code"></i> Cloudflare Workers &amp; Queues</span>
+            <span role="listitem"><i class="fas fa-database"></i> Supabase (PostgreSQL)</span>
+            <span role="listitem"><i class="fas fa-brain"></i> Google Gemini API</span>
+            <span role="listitem"><i class="fab fa-react"></i> Next.js + Tailwind CSS</span>
+            <span role="listitem"><i class="fas fa-shield-alt"></i> POPIA Compliant</span>
+        </div>
 
-    <article>
-        <h3>Project Overview</h3>
-        <p>A B2B SaaS platform designed to automate the extraction and pricing of construction tender documents. The system ingests complex PDFs (up to 300+ pages), extracts Bill of Quantities (BOQ) line items with 93% accuracy, and provides a real-time financial workbench for estimators. This solution reduced manual pricing time from 40 hours to under 15 minutes per document while maintaining full POPIA compliance.</p>
-    </article>
+        <div class="project-links" style="margin-bottom: 2.5rem;">
+            <a href="https://docuparse-portfolio.vercel.app" target="_blank" rel="noopener noreferrer" class="button">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+            <a href="https://github.com/lmakweya9/docuparse-portfolio" target="_blank" rel="noopener noreferrer" class="button button-outline">
+                <i class="fab fa-github"></i> View Source Code
+            </a>
+            <a href="https://docuparse-portfolio.vercel.app/samples/sample-tender-office-renovation.pdf" target="_blank" rel="noopener noreferrer" class="button button-outline">
+                <i class="fas fa-file-pdf"></i> Sample Tender PDF
+            </a>
+        </div>
 
-    <article>
-        <h3>Technical Architecture</h3>
-        <ul>
-            <li><strong>Serverless Ingestion:</strong> Utilized Cloudflare Workers to handle file uploads directly to Supabase Storage, bypassing traditional server bottlenecks and reducing cold-start latency.</li>
-            <li><strong>Asynchronous AI Processing:</strong> Implemented Cloudflare Queues to manage background processing jobs. Large PDFs are batched into 20-item chunks to prevent API timeouts and ensure reliable extraction even during peak load.</li>
-            <li><strong>LLM Integration:</strong> Leveraged Google Gemini API with custom prompt engineering to parse unstructured tender text into structured JSON. Integrated retry logic and confidence scoring to validate extracted financial data.</li>
-            <li><strong>Real-Time Frontend:</strong> Built a React dashboard with stateless JWT authentication. Features live recalculation engines that update totals instantly as users adjust AI-extracted rates.</li>
-            <li><strong>Data Compliance:</strong> Designed encrypted storage schemas in Supabase with row-level security (RLS) to ensure sensitive business documents meet POPIA requirements.</li>
-        </ul>
-    </article>
+        <article>
+            <h3>Project Overview</h3>
+            <p>A B2B SaaS architecture designed to automate the extraction and pricing of construction tender documents. The system ingests complex PDFs (up to 300+ pages), extracts Bill of Quantities (BOQ) line items with 93% accuracy, and provides a real-time financial workbench for estimators. This solution reduced manual pricing time from 40 hours to under 15 minutes per document while maintaining full POPIA compliance.</p>
+            <p style="margin-top: 1rem;"><strong>Demo Note:</strong> The live Vercel deployment runs a safe, self-contained interactive workbench using synthetic data—no real tender documents, pricing formulas, or live API keys are exposed.</p>
+        </article>
 
-    <article>
-        <h3>Key Achievements</h3>
-        <ul>
-            <li>Achieved 93% accuracy on BOQ line-item extraction across diverse document formats.</li>
-            <li>Reduced average tender pricing time by 95% (40hrs → &lt;15mins).</li>
-            <li>Integrated National Treasury eTenders API to sync 320+ live government tenders automatically.</li>
-            <li>Successfully handled 79MB+ scanned PDFs through optimized chunking and queue management.</li>
-        </ul>
-    </article>
+        <article>
+            <h3>Technical Architecture</h3>
+            <ul>
+                <li><strong>Serverless Ingestion:</strong> Utilized Cloudflare Workers to handle file uploads directly to Supabase Storage, bypassing traditional server bottlenecks and reducing cold-start latency.</li>
+                <li><strong>Asynchronous AI Processing:</strong> Implemented Cloudflare Queues to manage background processing jobs. Large PDFs are batched into 20-item chunks to prevent API timeouts and ensure reliable extraction even during peak load.</li>
+                <li><strong>LLM Integration:</strong> Leveraged Google Gemini API with custom prompt engineering to parse unstructured tender text into structured JSON. Integrated retry logic and confidence scoring to validate extracted financial data.</li>
+                <li><strong>Real-Time Frontend:</strong> Built a React / Next.js dashboard with stateless JWT authentication. Features live recalculation engines that update totals instantly as users adjust AI-extracted rates.</li>
+                <li><strong>Data Compliance:</strong> Designed encrypted storage schemas in Supabase with row-level security (RLS) to ensure sensitive business documents meet POPIA requirements.</li>
+            </ul>
+        </article>
 
-    <div style="margin-top: 3rem; text-align: center;">
-        <a href="../index.html#projects" class="button">← Back to Portfolio</a>
-    </div>
-</section>
+        <article>
+            <h3>Key Achievements</h3>
+            <ul>
+                <li>Achieved 93% accuracy on BOQ line-item extraction across diverse document formats.</li>
+                <li>Reduced average tender pricing time by 95% (40hrs &rarr; &lt;15mins).</li>
+                <li>Integrated National Treasury eTenders API to sync 320+ live government tenders automatically.</li>
+                <li>Successfully handled 79MB+ scanned PDFs through optimized chunking and queue management.</li>
+            </ul>
+        </article>
 
-<!-- Footer -->
-<footer role="contentinfo">
-    <p>&copy; 2026 Lesego Makweya.</p>
-</footer>
+        <div class="project-links" style="margin-top: 3rem; justify-content: center;">
+            <a href="https://docuparse-portfolio.vercel.app" target="_blank" rel="noopener noreferrer" class="button">
+                <i class="fas fa-external-link-alt"></i> Launch Live Demo
+            </a>
+            <a href="https://github.com/lmakweya9/docuparse-portfolio" target="_blank" rel="noopener noreferrer" class="button button-outline">
+                <i class="fab fa-github"></i> GitHub Repo
+            </a>
+            <a href="../index.html#projects" class="button button-outline">&larr; Back to Portfolio</a>
+        </div>
+    </section>
 
-<!-- Parent Scripts (Clean Folder Structure) -->
-<script src="../js/script.js"></script>
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2026 Lesego Makweya.</p>
+    </footer>
+
+    <!-- Parent Scripts -->
+    <script src="../js/script.js"></script>
 </body>
 </html>
